@@ -3,11 +3,7 @@
 
 Il corso è basato su 7 lezioni di informatica e 3 lezioni di economia.
 Le lezioni di informatica sono tenute dal **Prof. Emanuele Panizzi** con la collaborazione dei tutor
-** Luca Tartaglia **
-** Dario Vitulli **
-** Giorgio De Propris **
-** Giuseppe Marzo **
-
+**Dott. Luca Tartaglia**, **Dott. Dario Vitulli**, **Dott. Giorgio De Propris**, **Dott. Giuseppe Marzo**.
 
 Durante le lezioni di informatica progetteremo un'app per iPhone.
 
