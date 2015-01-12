@@ -7,7 +7,7 @@ Le lezioni di informatica sono tenute dal **Prof. Emanuele Panizzi** con la coll
 
 Durante le lezioni di informatica progetteremo un'app per iPhone.
 
-Il repository GitHub del corso è: [https://github.com/panizzi/app-startup2015/wiki/Home/_edit](https://github.com/panizzi/app-startup2015/wiki/Home/_edit)
+Il repository GitHub del corso è: [https://github.com/panizzi/app-startup2015](https://github.com/panizzi/app-startup2015)
 
 Calendario delle lezioni:
 
